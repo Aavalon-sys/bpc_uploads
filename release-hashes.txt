@@ -7,9 +7,9 @@ SHA256 hash of bypass-paywalls-chrome-clean-android-custom.crx:
 SHA256 hash of bypass-paywalls-chrome-clean-latest.crx:
 c083c77bfe961d847771f502bed05596818aa42d083e4ae6560455d66d3a3bfb
 SHA256 hash of bypass-paywalls-chrome-clean-master.zip:
-fb9000ea1490b1eeeeb7abb89ac2cf9b54591e6af375d9eb4ab5c020d188ab84
+20c83cdd4ad552e7af3ea2f9a703fc83c311d5da9d6092398ec5a0047f695675
 SHA256 hash of bypass-paywalls-firefox-clean-master.zip:
-dfe760cf21547f48db21c08fa0650b97f9c6680c17f325de2a213ca6c6bacbdf
+03cbd9c6b886afbea77be70632022997113798123fddfb736967c32bcb2a4208
 SHA256 hash of bypass_paywalls_clean-4.5.0.0-custom.xpi:
 5040fa85682885506d4a7e49c58de264d93353d6564578547cf684819b06f12b
 SHA256 hash of bypass_paywalls_clean-4.5.0.0.xpi:
