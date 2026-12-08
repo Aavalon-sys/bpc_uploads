@@ -14,9 +14,9 @@ SHA256 hash of bypass_paywalls_clean-4.5.0.0-custom.xpi:
 5040fa85682885506d4a7e49c58de264d93353d6564578547cf684819b06f12b
 SHA256 hash of bypass_paywalls_clean-4.5.0.0.xpi:
 85436966aa8ae4f04c3dac7f1858a1efd9d823d6beb7940dc10fd1c51b19d853
-SHA256 hash of bypass_paywalls_clean-4.5.0.7-custom.xpi:
-15b976d914c584d59125799db423efdf02033af9d08c6a533e0d7ea4ac58d847
-SHA256 hash of bypass_paywalls_clean-4.5.0.7.xpi:
-c3f84119df9e3e2b2f2931d0f82469c8664f5ca55f75f156d76d8cea94cb691f
+SHA256 hash of bypass_paywalls_clean-4.5.1.0-custom.xpi:
+4522f2f9dc4650f36b04732d2a817209eff36b8a252b31bed2dfe1f84b880320
+SHA256 hash of bypass_paywalls_clean-4.5.1.0.xpi:
+990e1a8576258dc743ce5c3313f25e9bf3adc22952df27c25d46de8fd10e0503
 SHA256 hash of bypass_paywalls_clean-latest.xpi:
-c3f84119df9e3e2b2f2931d0f82469c8664f5ca55f75f156d76d8cea94cb691f
+990e1a8576258dc743ce5c3313f25e9bf3adc22952df27c25d46de8fd10e0503
