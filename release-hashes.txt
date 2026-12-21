@@ -2,14 +2,16 @@ SHA256 hash of bypass-paywalls-chrome-clean-4.5.1.0.crx:
 2deadcfcc0b2fef542ec8125398b25d8672f37fa9b529a15b688b6b6128780f2
 SHA256 hash of bypass-paywalls-chrome-clean-4.5.2.0.crx:
 51c23ff5b5e93510fa29753ac80c4408b7396da85bdc033731c90463ced24848
+SHA256 hash of bypass-paywalls-chrome-clean-4.5.2.1.crx:
+56b1a2e64be84b88c8bf3809ef8c7a5ace85956cb56587fefb505f7c7d1cdbdc
 SHA256 hash of bypass-paywalls-chrome-clean-android-custom.crx:
 714eef15f0608d4c43d358fa12c1e28aa9bf8b45c34a0d61a5780dfcd7bdcde8
 SHA256 hash of bypass-paywalls-chrome-clean-latest.crx:
-51c23ff5b5e93510fa29753ac80c4408b7396da85bdc033731c90463ced24848
+56b1a2e64be84b88c8bf3809ef8c7a5ace85956cb56587fefb505f7c7d1cdbdc
 SHA256 hash of bypass-paywalls-chrome-clean-master.zip:
-199a7948c09f1f4340b5450f99fa0a1ee88b1060f8740a0eacec6b36dd4042a5
+b2f844af76fa4e1a69c12d5bd3035bd54b19284d50b09fdac36cbced434c0ad6
 SHA256 hash of bypass-paywalls-firefox-clean-master.zip:
-d3ba2070ce47773e54e6c9887af2f4b739aaed4c3e50bd4550d0d7779c486ef1
+04b8625f1ee1b8141ab95e0bca0f952c615a0300d775560bda453fb3ea55c1f4
 SHA256 hash of bypass_paywalls_clean-4.5.1.0-custom.xpi:
 4522f2f9dc4650f36b04732d2a817209eff36b8a252b31bed2dfe1f84b880320
 SHA256 hash of bypass_paywalls_clean-4.5.1.0.xpi:
@@ -18,5 +20,9 @@ SHA256 hash of bypass_paywalls_clean-4.5.2.0-custom.xpi:
 01ec2250d3aa90075953e7156e57516039c3ae2584e3e548f258806de6c58a21
 SHA256 hash of bypass_paywalls_clean-4.5.2.0.xpi:
 afd49155793e2b89ff91993310ce17413a7764e636b4c2eb3fc13bd2e49a84fa
+SHA256 hash of bypass_paywalls_clean-4.5.2.1-custom.xpi:
+bcab440e5b5c6e5404b7b7e1f2937e06192219bc1444100c4daef3aa61e3e8fd
+SHA256 hash of bypass_paywalls_clean-4.5.2.1.xpi:
+9184e23147142c02938ca41aa110f48add2d12ef66a73676914a35bbb727d095
 SHA256 hash of bypass_paywalls_clean-latest.xpi:
-afd49155793e2b89ff91993310ce17413a7764e636b4c2eb3fc13bd2e49a84fa
+9184e23147142c02938ca41aa110f48add2d12ef66a73676914a35bbb727d095
